@@ -1,4 +1,9 @@
 # spotify Blocklist for Pi-hole
+apresolve.spotify.com
+accounts.spotify.com
+aet.spotify.com
+misc.spotifycdn.com
+spclient.wg.spotify.com
 gcdn.2mdn.net
 r9---sn-n4v7kn76.c.2mdn.net
 gew1-accesspoint-b-zzfg.ap.spotify.com
