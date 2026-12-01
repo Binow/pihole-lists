@@ -1,5 +1,6 @@
 # spotify Blocklist for Pi-hole
 apresolve.spotify.com
+image-cdn-fa.spotifycdn.com
 accounts.spotify.com
 aet.spotify.com
 misc.spotifycdn.com
