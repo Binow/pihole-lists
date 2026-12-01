@@ -13,6 +13,8 @@ dns3.p07.nsone.net
 dns4.p07.nsone.net
 audio-sp-fra2.pscdn.co
 104.199.65.11
+gue1-spclient.spotify.com
+video-cf.spotifycdn.com
 
 # Don't block entries below, they are needed for Spotify to be fully functional.
 apresolve.spotify.com #access point list also used for chromecast
