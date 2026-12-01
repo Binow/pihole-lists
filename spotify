@@ -18,7 +18,7 @@ video-cf.spotifycdn.com
 seekpanels.spotifycdn.com
 spclient.wg.spotify.com
 subtitles.spotifycdn.com
-
+gue1-dealer.g2.spotify.com
 
 # Don't block entries below, they are needed for Spotify to be fully functional.
 apresolve.spotify.com #access point list also used for chromecast
